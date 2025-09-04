@@ -1,0 +1,41 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration (SDK path etc.)
+local.properties
+
+# Android Studio files
+*.iml
+.idea/
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Keystore files (important: do NOT upload signing keys!)
+*.jks
+*.keystore
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Capture files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin specific temp files
+*.kt~
+*.kts~
+
+# Log files
+*.log
+
+# APK / bundle outputs
+*.apk
+*.aab
