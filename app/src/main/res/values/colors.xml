@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="lightBackground">#F8F8F8</color>
+    <color name="coloredBackground">#F89864</color>
+    <color name="texts">#554238</color>
+    <color name="operation_text_color">#55423866</color>
 </resources>

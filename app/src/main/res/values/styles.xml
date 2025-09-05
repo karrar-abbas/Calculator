@@ -3,7 +3,7 @@
 
     <style name="lightButton" parent="Widget.AppCompat.Button">
         <item name="android:background">@drawable/rounded_button</item>
-        <item name="android:textColor">#554238</item>
+        <item name="android:textColor">@color/texts</item>
         <item name="android:textStyle">normal</item>
         <item name="android:textSize">22sp</item>
         <item name="fontFamily">@font/doppio_one_regular</item>
@@ -16,7 +16,7 @@
 
     <style name="orangeButton" parent="Widget.AppCompat.Button">
         <item name="android:background">@drawable/rounded_orange_button</item>
-        <item name="android:textColor">#F8F8F8</item>
+        <item name="android:textColor">@color/lightBackground</item>
         <item name="android:textStyle">normal</item>
         <item name="android:textSize">22sp</item>
         <item name="fontFamily">@font/doppio_one_regular</item>
